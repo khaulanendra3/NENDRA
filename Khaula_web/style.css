@@ -1,0 +1,42 @@
+  html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+
+      /* Membuat header menempel di atas layar */
+      header {
+        background-color: #333;
+        color: white;
+        padding: 15px;
+        position: fixed;
+        top: 0;
+        width: 100%;
+      }
+
+      nav a {
+        color: white;
+        margin-right: 15px;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      nav a:hover {
+        color: #4caf50;
+      }
+
+      /* Memberikan ruang agar konten tidak tertutup oleh header */
+      main {
+        padding: 20px;
+      }
+
+      /* Mengatur setiap section agar memiliki tinggi minimal setinggi layar */
+      section {
+        min-height: 100vh;
+        padding-top: 70px; /* Jarak ekstra agar judul tidak tertutup menu */
+        border-bottom: 2px dashed #ccc;
+      }
